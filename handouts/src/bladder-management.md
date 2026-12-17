@@ -18,7 +18,18 @@ Pets with spinal cord problems may be unable to urinate on their own, for a shor
 
 Express **3–4 times a day** (or as directed). This takes practice — be patient with yourself and your pet.
 
-Videos and detailed instructions: **www.dodgerslist.com**
+Videos and detailed instructions from **Purdue University Veterinary Hospital**:
+
+- Bladder expression, female dog:\
+  <https://youtu.be/Qyc181o-g0A>
+- Bladder expression, male dog:\
+  <https://youtu.be/G8kuOD2Iup4>
+- Passive range of motion exercises:\
+  <https://youtu.be/iKECEsYJ0r0>
+- Weight shifting exercises:\
+  <https://youtu.be/S6QokKi58jI>
+- Physical rehabilitation (all videos):\
+  <https://vet.purdue.edu/hospital/small-animal/services/physical-rehabilitation.php>
 
 ## When can I stop?
 **Good sign:** your pet urinates on their own with a **strong, steady stream** — you may stop expressing (check with us first).
